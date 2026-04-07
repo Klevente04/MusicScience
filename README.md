@@ -14,6 +14,9 @@ The analysis uses the **"Spotify and YouTube"** dataset, which contains 26 param
 * **YouTube Metrics:** Video title, Likes, Comments, Views, etc.
 * **Audio Features:** Pitch, Duration, Energy, Danceability, Speechiness, Liveness, and more.
 
+Link for the public dataset:
+https://www.kaggle.com/datasets/salvatorerastelli/spotify-and-youtube
+
 ## Main Python Libraries Used In This Project
 * **Python** (Pandas, NumPy)
 * **Data Visualization** (Plotly / Matplotlib / Seaborn)
